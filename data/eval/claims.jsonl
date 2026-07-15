@@ -1,0 +1,12 @@
+{"claim": "Der EU AI Act verfolgt einen risikobasierten Ansatz zur Regulierung von KI-Systemen.", "gold_verdict": "SUPPORTED", "gold_source": "eu_ai_act"}
+{"claim": "Anbieter von Hochrisiko-KI-Systemen muessen strenge Anforderungen an Transparenz und menschliche Aufsicht erfuellen.", "gold_verdict": "SUPPORTED", "gold_source": "eu_ai_act"}
+{"claim": "Verstoesse gegen den EU AI Act koennen mit Bussgeldern geahndet werden.", "gold_verdict": "SUPPORTED", "gold_source": "eu_ai_act"}
+{"claim": "Muenchen plant den Ausbau des U-Bahn-Netzes um zwei neue Linien.", "gold_verdict": "SUPPORTED", "gold_source": "muc_transit"}
+{"claim": "Die fruehere 10H-Abstandsregel fuer Windraeder wurde inzwischen gelockert.", "gold_verdict": "SUPPORTED", "gold_source": "energiewende_bayern"}
+{"claim": "Muenchen hat eines der guenstigsten Mietniveaus in Deutschland.", "gold_verdict": "REFUTED", "gold_source": "housing_muc"}
+{"claim": "Die Stadt Muenchen plant die Einfuehrung einer City-Maut fuer die Innenstadt.", "gold_verdict": "REFUTED", "gold_source": "staedtische_dementis"}
+{"claim": "Ab dem kommenden Jahr gilt in Muenchen ein generelles Diesel-Fahrverbot fuer die gesamte Stadt.", "gold_verdict": "REFUTED", "gold_source": "staedtische_dementis"}
+{"claim": "Der Ausbau des Radverkehrsnetzes ist ein erklaertes Ziel der Muenchner Verkehrspolitik.", "gold_verdict": "SUPPORTED", "gold_source": "cycling_muc"}
+{"claim": "Der Radentscheid Muenchen ist zufrieden mit dem Ausbautempo der Stadtverwaltung.", "gold_verdict": "REFUTED", "gold_source": "cycling_muc"}
+{"claim": "In Muenchen gibt es eine gesetzliche Pflicht fuer vegane Kantinen in allen Schulen.", "gold_verdict": "NOT_ENOUGH_EVIDENCE", "gold_source": null}
+{"claim": "Bayern erzielt einen groesseren Anteil seiner erneuerbaren Energien aus Windkraft als aus Photovoltaik und Wasserkraft.", "gold_verdict": "REFUTED", "gold_source": "energiewende_bayern"}

@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.chroma_index/
+audit_logs/
+eval_report.json
+.venv/
+*.egg-info/
